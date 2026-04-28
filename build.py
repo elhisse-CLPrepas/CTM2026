@@ -1743,13 +1743,23 @@ def generate_readme():
     """Génère le README de déploiement"""
     readme_content = """# LAB-NUMERIQUE-IA | CTM
 
-Projet CTM de laboratoire numérique, d’intelligence artificielle, de documentation et de transmission.
+Projet CTM de laboratoire numérique, d’intelligence artificielle, de documentation et de transmission."""
 
 ## Objectif
 
-Comprendre, pratiquer, documenter et transmettre.
+"""Comprendre, pratiquer, documenter et transmettre.
 """
+if __name__ == "__main__":
+    print("Démarrage du build CTM LAB-NUMERIQUE-IA...")
 
+    create_directory_structure()
+    generate_html()
+    generate_css()
+    generate_js()
+    generate_data_files()
+
+    print("Build terminé avec succès.")
+    print("Dossier généré : public_html/ctm-lab-num/")
 ## Déploiement du laboratoire numérique
 
 ### Structure du projet

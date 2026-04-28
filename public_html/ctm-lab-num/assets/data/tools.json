@@ -1,0 +1,52 @@
+{
+  "tools": [
+    {
+      "id": "vscode",
+      "nom": "VS Code",
+      "famille": "Éditeur",
+      "niveau": "débutant",
+      "role": "Centre de travail : fichiers, terminal, Git, extensions",
+      "usage_ctm": "Éditeur principal pour tous les fichiers du LAB"
+    },
+    {
+      "id": "git",
+      "nom": "Git",
+      "famille": "Versioning",
+      "niveau": "débutant",
+      "role": "Mémoire du projet, historique, branches",
+      "usage_ctm": "Traçabilité complète des articles et scripts"
+    },
+    {
+      "id": "github",
+      "nom": "GitHub",
+      "famille": "Collaboration",
+      "niveau": "débutant",
+      "role": "Dépôts, issues, pull requests",
+      "usage_ctm": "Organisation et suivi des micro-projets"
+    },
+    {
+      "id": "python",
+      "nom": "Python",
+      "famille": "Langage",
+      "niveau": "intermédiaire",
+      "role": "Automatisation, scripts, génération",
+      "usage_ctm": "Scripts de validation et génération de docs"
+    },
+    {
+      "id": "html-css-js",
+      "nom": "HTML/CSS/JS",
+      "famille": "Frontend",
+      "niveau": "débutant",
+      "role": "Pages publiques, interactions",
+      "usage_ctm": "Interface du blog et des outils"
+    },
+    {
+      "id": "ia",
+      "nom": "IA Assistants",
+      "famille": "IA",
+      "niveau": "débutant",
+      "role": "Aide à la conception et documentation",
+      "usage_ctm": "Génération et correction de contenu"
+    }
+  ]
+}

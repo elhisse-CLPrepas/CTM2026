@@ -1,0 +1,19 @@
+{
+  "entries": [
+    {
+      "date": "2026-04-01",
+      "event": "Création du dossier de référence",
+      "type": "decision"
+    },
+    {
+      "date": "2026-04-02",
+      "event": "Validation de l'architecture frontend",
+      "type": "decision"
+    },
+    {
+      "date": "2026-04-03",
+      "event": "Correction des liens canoniques",
+      "type": "correction"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "microprojets": [
+    {
+      "titre": "Page référence V1",
+      "objectif": "Publier clprepas.com/ctm-lab-num/",
+      "statut": "terminé",
+      "resultat": "Page accessible et responsive"
+    },
+    {
+      "titre": "Fiche outil Git",
+      "objectif": "Expliquer Git par un cas CTM",
+      "statut": "en cours",
+      "resultat": "Fiche + exercice + captures"
+    },
+    {
+      "titre": "Script de validation JSON",
+      "objectif": "Contrôler les fichiers data",
+      "statut": "en cours",
+      "resultat": "Script Python fonctionnel"
+    }
+  ]
+}
